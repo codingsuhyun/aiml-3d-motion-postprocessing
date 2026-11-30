@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+data/processed/
+data/raw_videos/*.mp4
+report/
