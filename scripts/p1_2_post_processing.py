@@ -30,7 +30,7 @@ def load_raw_keypoints(npz_path):
     return np.array(pts_seq)   # (T,33,3)
 
 
-def create_height_corrected_target(raw_seq): #여기에 교수님이 바닥 맞추는 코드는 해놨으니까 너가 알아서 코드 추가해 
+def create_height_corrected_target(raw_seq): #여기에 교수님이 바닥 맞추는 코드는 해놨으니까 내가 알아서 코드 추가하기
     """
     raw_seq: (T,33,3)
     Return target height corrected (T,33,3)

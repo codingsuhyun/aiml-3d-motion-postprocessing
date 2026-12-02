@@ -1,18 +1,3 @@
-"""
-후처리 전(raw) 모션을 viser로 재생한다.
-
-사용법 (final_project 폴더에서):
-    python scripts/view_raw.py                              # 정면 + 측면 나란히
-    python scripts/view_raw.py swing_side_1                 # 하나만
-    python scripts/view_raw.py swing_front_1 swing_side_1   # 여러 개 나란히
-    python scripts/view_raw.py swing_front_1_A swing_front_1_B   # 후처리 결과(processed/*_target.npy) 비교
-
-- raw 그대로 재생한다. 단, world 좌표는 골반이 원점(y=0)이라 발이 바닥 아래에 있으므로
-  '시퀀스 전체에서 가장 낮은 발 높이' 하나만큼 위로 올려서 그리드 위에 세운다.
-  (상수 하나를 더하는 것뿐이라 떨림·튐 같은 문제는 그대로 보인다)
-- 브라우저에서 http://localhost:8080 열기. 종료는 Ctrl+C.
-- 화면 오른쪽 GUI에서 일시정지 / 프레임 이동 / 속도 조절 가능.
-"""
 import os
 import sys
 import time
